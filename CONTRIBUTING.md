@@ -42,4 +42,4 @@ The repository follows the Straw Hat [NodeJS directory structure](https://github
 
 ## Commits
 
-Use [Conventional Commits](https://www.conventionalcommits.org/), for example `fix(content): keep search results when switching tabs`, and sign off every commit with `git commit -s` to certify the [Developer Certificate of Origin](https://developercertificate.org/).
+Use [Conventional Commits](https://www.conventionalcommits.org/), for example `fix(content): keep search results when switching tabs`, and sign off every commit with `git commit -s` to certify the [Developer Certificate of Origin](https://developercertificate.org/), except release commits that the release GitHub App creates.
