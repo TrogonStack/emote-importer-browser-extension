@@ -16,7 +16,7 @@ The validator reports two "Unsafe assignment to innerHTML" warnings from React D
 
 ### Source code
 
-Answer **Yes** to "Do You Need to Submit Source Code?", since Vite bundles the code, and upload the release's **Source code (zip)**, for example `https://github.com/TrogonStack/emote-importer-browser-extension/archive/refs/tags/v0.2.0.zip`. GitHub builds it from the release tag, so it matches the upload.
+Answer **Yes** to "Do You Need to Submit Source Code?", since Vite bundles the code, and upload the release's **Source code (zip)**, for example `https://github.com/TrogonStack/emote-importer-browser-extension/archive/refs/tags/emote-importer-browser-extension@v0.2.0.zip`. GitHub builds it from the release tag, so it matches the upload.
 
 ## Describe add-on
 
