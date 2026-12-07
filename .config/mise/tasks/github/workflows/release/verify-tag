@@ -4,8 +4,8 @@ set -euo pipefail
 
 release_tag="${RELEASE_TAG:?RELEASE_TAG is required}"
 ref="${GITHUB_REF:?GITHUB_REF is required}"
-if [[ ! "$release_tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-  echo "Release tag $release_tag is not a version tag such as v1.2.3" >&2
+if [[ ! "$release_tag" =~ ^emote-importer-browser-extension@v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+  echo "Release tag $release_tag is not a version tag such as emote-importer-browser-extension@v1.2.3" >&2
   exit 1
 fi
 if [[ "$ref" != "refs/tags/$release_tag" ]]; then
