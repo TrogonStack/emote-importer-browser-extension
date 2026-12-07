@@ -4,8 +4,9 @@ set -euo pipefail
 
 release_tag="${RELEASE_TAG:?RELEASE_TAG is required}"
 ref="${GITHUB_REF:?GITHUB_REF is required}"
-if [[ ! "$release_tag" =~ ^emote-importer-browser-extension@v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-  echo "Release tag $release_tag is not a version tag such as emote-importer-browser-extension@v1.2.3" >&2
+component=$(jq -r '.packages["."].component' "$MISE_PROJECT_ROOT/.github/release-please-config.json")
+if [[ ! "$release_tag" =~ ^"${component}"@v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+  echo "Release tag $release_tag is not a version tag such as ${component}@v1.2.3" >&2
   exit 1
 fi
 if [[ "$ref" != "refs/tags/$release_tag" ]]; then
